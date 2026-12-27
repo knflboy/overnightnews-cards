@@ -21,7 +21,7 @@ cards = [f'<div class=tag>{e(c["tag"])}<em>{e(c.get("date", ""))}</em></div><h1>
 if c.get('numbers'):
     n = c['numbers']
     cards.append(f'<h2>{e(n["title"])}</h2>' + ''.join(f'<div class=r><span>{e(a)}</span><b>{e(v)}</b><i>{e(x)}</i></div>' for a, v, x in n['rows']) + f'<p class=n>{e(n.get("note", ""))}</p>')
-cards.append(items(c['wallet']) + '<div class=go>자세한 이야기는 네이버 블로그<br><b>밤사이 경제</b>에서</div><p class=n>투자 권유가 아닙니다</p>')
+cards.append(items(c['wallet']) + '<div class=go>저장해 두고<br><b>필요할 때 꺼내 보세요</b></div><p class=n>투자 권유가 아닙니다</p>')
 css = f"""@font-face{{font-family:PT;src:url('file://{F}');font-weight:45 920}}
 *{{margin:0;box-sizing:border-box}}body{{font-family:PT;word-break:keep-all;letter-spacing:-.02em}}.c{{position:relative;width:{W}px;height:{H}px;background:{N};color:{P};padding:100px 84px;overflow:hidden}}
 svg{{position:absolute;inset:0}}.c>*:not(svg){{position:relative}}.tag{{font-size:42px;font-weight:700;color:{O}}}em{{font-style:normal;color:{S};font-weight:500;margin-left:22px}}
